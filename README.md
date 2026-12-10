@@ -1,4 +1,4 @@
-# Hello, I'm Sameer.
+# Hello, I'm Sameer Vishwakarma.
 
 I believe great software isn't measured by how it looks.
 
